@@ -2,7 +2,7 @@
 | --- | --- |
 | Bề rộng tính đến viền | 320 px |
 | Bề rộng vùng nội dung | 273 px |
-| Lề trái, lề phải | 35 px, 35 px (từ `margin: 0 auto 1.5rem` trên khung 390 px)|
+| Lề trái, lề phải | 35 px|
 | Chiều cao tính đến viền | 174px |
 | Bề rộng thẻ tính đến viền khi Cỡ chữ Lớn (tải lại trang) | 400 px |
 
