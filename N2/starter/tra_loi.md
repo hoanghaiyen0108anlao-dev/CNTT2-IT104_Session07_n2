@@ -1,10 +1,10 @@
 | Đo trên thẻ "Cơm cá kho tộ" | Số đo |
-| --- | --- |
+|---|---|
 | Bề rộng tính đến viền | 320 px |
 | Bề rộng vùng nội dung | 273 px |
-| Lề trái, lề phải | 35 px|
+| Lề trái, lề phải | 35 px (ở khung 390 px, nếu phần tử cha không có đệm/lề ngang) |
 | Chiều cao tính đến viền | 174px |
 | Bề rộng thẻ tính đến viền khi Cỡ chữ Lớn (tải lại trang) | 400 px |
 
-1. **Nếu bỏ quy tắc `box-sizing` (về `content-box`), thẻ rộng bao nhiêu và vì sao:** Thẻ sẽ rộng **367 px** tính đến viền (`320 px` width + `6 px` viền trái + `1 px` viền phải + `20 px` đệm trái + `20 px` đệm phải), vì `content-box` chỉ tính `width: 20rem` cho vùng nội dung rồi cộng dồn đệm và viền ra ngoài.
-2. **Vì sao ở Cỡ chữ Lớn thẻ rộng hơn khung 390 px:** Vì bề rộng thẻ đặt cố định bằng `20rem` (không có `max-width`). Khi đổi Cỡ chữ Chrome sang Lớn (`1rem = 20 px`), `20 × 20 = 400 px`, vượt quá `390 px` của màn hình điện thoại.
+- **Nếu bỏ quy tắc `box-sizing`:** Thẻ rộng **367 px** tính đến viền (vì mặc định là `content-box`, `width: 20rem` = 320 px chỉ là vùng nội dung; trình duyệt sẽ cộng thêm `padding` trái/phải 20 + 20 = 40 px và `border` trái/phải 6 + 1 = 7 px).
+- **Vì sao ở Cỡ chữ Lớn thẻ rộng hơn khung 390 px:** Thẻ dùng `width: 20rem` cố định (không có `max-width`). Khi đổi cỡ chữ trình duyệt sang Lớn (1rem = 20 px), `20rem` thành 400 px, vượt quá 390 px của khung điện thoại.
